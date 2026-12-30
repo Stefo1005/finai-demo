@@ -13,6 +13,7 @@ App de finanzas personales para Perú. Lee los avisos que el BCP y Yape mandan p
 - Inicio en modo normal y con letra grande
 - Anotar saldo e ingresos
 - Movimientos, filtros y categorías; marcar una transferencia como gasto
+- [Todo el año](https://stefo1005.github.io/finai-demo/#ano): gasto por mes, por categoría y patrones que se repiten
 - Día de cobro, pagos fijos y objetivo de ahorro
 - "¿Puedo comprar algo?": simula una compra
 - Enséñale a FinAI: ordenar todos los gastos de un comercio de una vez
